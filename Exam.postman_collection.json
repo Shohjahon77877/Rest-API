@@ -1,0 +1,146 @@
+{
+	"info": {
+		"_postman_id": "8deba495-726a-4546-b51c-f90f9902b814",
+		"name": "Exam",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44923400",
+		"_collection_link": "https://shohjahontoshboyev.postman.co/workspace/Shohjahon-Toshboyev's-Workspace~3071911d-cad7-4f5e-8695-ff4f790e52a5/collection/44923400-8deba495-726a-4546-b51c-f90f9902b814?action=share&source=collection_link&creator=44923400"
+	},
+	"item": [
+		{
+			"name": "localhost:3000/hospital",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Shoh Med\",\r\n    \"address\": \"Tashkent City 10004\",\r\n    \"email\": \"shoh@gmail.com\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3000/hospital",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"hospital"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:3000/patients",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"full_name\": \"Eshmat Eshmatov\",\r\n    \"age\": 27,\r\n    \"phone_number\": \"+998901178990\" \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/patients",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"patients"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:3000/workers",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"full_name\": \"Ali Aliboyev\",\r\n    \"email\": \"aliboyevali@gmail.com\",\r\n    \"role\": \"DOCTOR\",\r\n    \"hospitalId\": 1\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3000/workers",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"workers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:3000/appointments",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"time\": \"2025-09-01T09:00:00Z\",\r\n    \"workerId\": 1,\r\n    \"patientId\": 1\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3000/appointments",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"appointments"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
